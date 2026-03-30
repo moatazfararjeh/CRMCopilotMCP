@@ -1,0 +1,68 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="QuickTest\**" />
+    <Compile Remove="TestRunner\**" />
+    <Compile Remove="Scripts\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="Scripts\AddEntitiesToAdminApp.cs" />
+    <Compile Include="Scripts\AddField_IncidentForm.cs" />
+    <Compile Include="Scripts\CreateCoreEntities.cs" />
+    <Compile Include="Scripts\CreateEntity_Region.cs" />
+    <Compile Include="Scripts\CreateLookupEntities.cs" />
+    <Compile Include="Scripts\CreateSolution.cs" />
+    <Compile Include="Scripts\CreateWorkflow_CaseEmail.cs" />
+    <Compile Include="Scripts\FormDesign_AllLookups.cs" />
+    <Compile Include="Scripts\FormDesign_CoreEntities.cs" />
+    <Compile Include="Scripts\FormDesign_Region.cs" />
+    <Compile Include="Scripts\InspectCrm.cs" />
+    <Compile Include="Scripts\SeedLookupData.cs" />
+    <Compile Include="Scripts\SeedWorkflowData_Complaints.cs" />
+    <Compile Include="Scripts\SeedWorkflowData_ExitFuneral.cs" />
+    <Compile Include="Scripts\SeedWorkflowData_Transfer.cs" />
+    <Compile Include="Scripts\ViewDesign_AllLookups.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="Scripts\AddEntitiesToAdminApp.csproj" />
+    <None Include="Scripts\AddField_IncidentForm.csproj" />
+    <None Include="Scripts\CreateCoreEntities.csproj" />
+    <None Include="Scripts\CreateEntity_Region.csproj" />
+    <None Include="Scripts\CreateLookupEntities.csproj" />
+    <None Include="Scripts\CreateSolution.csproj" />
+    <None Include="Scripts\CreateWorkflow_CaseEmail.csproj" />
+    <None Include="Scripts\FormDesign_AllLookups.csproj" />
+    <None Include="Scripts\FormDesign_CoreEntities.csproj" />
+    <None Include="Scripts\FormDesign_Region.csproj" />
+    <None Include="Scripts\InspectCrm.csproj" />
+    <None Include="Scripts\SeedLookupData.csproj" />
+    <None Include="Scripts\SeedWorkflowData_Complaints.csproj" />
+    <None Include="Scripts\SeedWorkflowData_ExitFuneral.csproj" />
+    <None Include="Scripts\SeedWorkflowData_Transfer.csproj" />
+    <None Include="Scripts\ViewDesign_AllLookups.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ModelContextProtocol" Version="0.6.0-preview.1" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="8.0.1" />
+    <PackageReference Include="Microsoft.Extensions.Http" Version="8.0.1" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

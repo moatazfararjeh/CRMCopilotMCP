@@ -1,0 +1,2 @@
+CRM On-Premise MCP Server (.NET 8) running on stdio
+Target CRM: https://kafdcrm365.netways1.com/api/data/v9.1/

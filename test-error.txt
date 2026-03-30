@@ -1,0 +1,2 @@
+CRM On-Premise MCP Server (.NET 8) running on stdio
+Target CRM: http://test001.netways1.com

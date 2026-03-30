@@ -1,0 +1,3 @@
+﻿{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"test","version":"1.0"}}}
+{"jsonrpc":"2.0","method":"notifications/initialized","params":{}}
+{"method":"tools/call","params":{"arguments":{"filter":"ismanaged eq false and isvisible eq true and createdon ge 2026-02-01T00:00:00Z and createdon le 2026-02-28T23:59:59Z","orderby":"createdon desc","entitySetName":"solutions","select":"uniquename,friendlyname,version,solutionid,createdon","top":100},"name":"get_records"},"id":2,"jsonrpc":"2.0"}
